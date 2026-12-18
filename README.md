@@ -2,10 +2,6 @@
 
 A machine learning project that predicts whether a water sample is **potable (safe to drink)** or **not potable** based on its physicochemical properties.
 
-## Live Demo
-
-### [Link](https://water-potability-predict.streamlit.app/)
-
 ---
 
 ## Project Overview
